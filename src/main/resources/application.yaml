@@ -7,22 +7,4 @@ spring:
 
   cloud:
     config:
-      uri: http://localhost:9000
-
-#this file in enrollment-service/src/main/resources/application.yaml
-
-
-
-
-#spring:
-#  application:
-#    name: enrollment-service
-#
-#  config:
-#    import: "configserver:"
-#
-#  cloud:
-#    config:
-#      uri: http://config.platform:9000
-#
-##this file in enrollment-service/src/main/resources/application.yaml
+      uri: http://config.platform:9000
