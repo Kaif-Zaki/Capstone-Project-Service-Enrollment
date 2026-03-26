@@ -10,3 +10,6 @@ spring:
       uri: http://localhost:9000
 
 #this file in enrollment-service/src/main/resources/application.yaml
+
+
+
